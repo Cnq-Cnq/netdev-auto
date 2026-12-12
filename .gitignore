@@ -1,0 +1,23 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 忽略环境变量文件（可能含密码）
+.env
+.env.local
+
+# 忽略真实设备配置备份（含设备配置内容，不公开）
+backup_*.txt
+
+# 忽略旧版本与归档
+*_old_backup.py
+_archive/
+*.log
+
+# eNSP 拓扑工程与设备镜像（体积大，不是源码）
+netaauto/
+netauto/
+
+# 编辑器配置
+.vscode/
